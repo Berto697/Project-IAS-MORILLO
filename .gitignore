@@ -1,0 +1,14 @@
+# Sensitive config, keys, backups, logs, and uploaded files
+config/config.php
+database/local_credentials.txt
+*.log
+*.key
+*.bak
+backups/
+keys/
+uploads/
+assets/uploads/*
+!assets/uploads/.htaccess
+!assets/uploads/.gitkeep
+.DS_Store
+Thumbs.db
